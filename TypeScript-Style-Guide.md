@@ -20,6 +20,11 @@
 5. Use two (2) spaces for indentation.
 6. The `export` keyword should be on its own line.
 7. Function and class signatures may exceed 80 chars; use a maximum of 80 chars for all other lines.
+8. Strings should always use single quotes if they do not contain interpolated values:
+```typescript
+  let foo = 'bar';       // static string
+  let baz = `${5 * 5}`;  // interpolated string
+```
 
 ## Classes
 1. Avoid public properties - use setters/getters.
